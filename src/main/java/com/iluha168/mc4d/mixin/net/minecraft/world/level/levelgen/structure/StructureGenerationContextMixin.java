@@ -14,11 +14,12 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 abstract class StructureGenerationContextMixin {
 
     @Redirect(
-        method = "makeRandom",
+        method = "makeRandom(JLnet/minecraft/world/level/ChunkPos;)Lnet/minecraft/world/level/levelgen/WorldgenRandom;",
         at = @At(
             value = "INVOKE",
             target = "Lnet/minecraft/world/level/levelgen/WorldgenRandom;setLargeFeatureSeed(JII)V"
-        )
+        ),
+        require = 1
     )
     private static void mc4d$setLargeFeatureSeed(
         WorldgenRandom random,
