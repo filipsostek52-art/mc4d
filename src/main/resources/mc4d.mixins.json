@@ -377,6 +377,7 @@
     "net.minecraft.world.level.levelgen.feature.trunkplacers.TrunkPlacerMixin",
     "net.minecraft.world.level.levelgen.feature.trunkplacers.UpwardsBranchingTrunkPlacerMixin",
     "net.minecraft.world.level.levelgen.structure.BoundingBoxMixin",
+    "net.minecraft.world.level.levelgen.structure.StructureGenerationContextMixin",
     "net.minecraft.world.level.levelgen.structure.placement.ConcentricRingsStructurePlacementMixin",
     "net.minecraft.world.level.levelgen.structure.placement.RandomSpreadStructurePlacementMixin",
     "net.minecraft.world.level.levelgen.structure.placement.StructurePlacementMixin",
